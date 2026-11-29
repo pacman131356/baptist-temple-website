@@ -123,7 +123,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,22,33,.55) 0%,rgba(12,22,33,.1) 35%,rgba(12,22,33,.82) 78%,var(--night) 100%),linear-gradient(90deg,rgba(12,22,33,.78) 0%,rgba(12,22,33,0) 68%)}
 .hero-inner{width:100%;padding-top:190px;padding-bottom:clamp(44px,6vw,72px)}
 .hero h1{max-width:12em}
-.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.24em;margin-bottom:-.16em} /* room for g, y, p, q, j descenders so they are never clipped */
 .hero h1 .line > span{display:inline-block;animation:rise 1s var(--ease) both}
 .hero h1 .line:nth-child(2) > span{animation-delay:.12s}
 @keyframes rise{from{transform:translateY(105%)}}
